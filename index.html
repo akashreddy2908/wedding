@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Wedding Invitation</title>
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#ffffff">
+
+    <style>
+        /* Reset margins and prevent scrolling on the wrapper */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden; 
+            background-color: #ffffff; /* Match your invitation background */
+        }
+
+        /* The Iframe Container */
+        .iframe-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            /* Make height 108% to push the Canva footer below the screen */
+            height: 108%; 
+            border: none;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            /* Shifts the content up slightly to center it since we made it taller */
+            transform: translateY(-2%); 
+        }
+
+        /* Loading Spinner (Optional but looks professional) */
+        .loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-family: sans-serif;
+            color: #888;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loading">Loading Invitation...</div>
+
+    <div class="iframe-wrapper">
+        <iframe 
+            src="https://yuvasriweddinginvitation.my.canva.site/" 
+            title="Wedding Invitation"
+            allow="fullscreen">
+        </iframe>
+    </div>
+
+</body>
+</html>
